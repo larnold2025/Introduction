@@ -1,0 +1,33 @@
+/*
+style.css
+Lilli
+5/25/2026
+style for intro and page 2
+*/
+
+h1 {
+ font-family: "Helvetica", Arial, sans-serif;
+ color: orange;
+ border-style: dotted;
+}
+
+/*
+I am using a border formatting option around the headings
+*/
+ 
+p {
+ color:brown;
+ font-size:14pt;
+}
+ol {
+ list-style: upper-roman;
+ color: brown;
+ font-size: 14pt;
+}
+a {
+ color: red;
+ font-size: 16pt;
+}
+body {
+ background-color: #FFE4C2;
+}
